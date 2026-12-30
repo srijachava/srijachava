@@ -3,6 +3,7 @@
 </div>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/srijachava/"><img src="https://img.shields.io/badge/LinkedIn-srijachava-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:srijachowdarychava03@gmail.com"><img src="https://img.shields.io/badge/Email-srijachowdarychava03%40gmail.com-1f3b2c?style=for-the-badge&logo=gmail&logoColor=b4d5bf" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Location-United%20States-1f3b2c?style=for-the-badge&logo=googlemaps&logoColor=b4d5bf" alt="United States" />
   <img src="https://img.shields.io/badge/Education-UF%20M.S.%20CS%20(2025--2027)-1f3b2c?style=for-the-badge&logo=academia&logoColor=b4d5bf" alt="University of Florida M.S. CS" />
@@ -128,5 +129,5 @@ Software Engineer and **M.S. Computer Science** student at the **University of F
 ---
 
 <p align="center">
-  <sub>Thanks for stopping by — feel free to reach out at <a href="mailto:srijachowdarychava03@gmail.com">srijachowdarychava03@gmail.com</a>.</sub>
+  <sub>Thanks for stopping by — connect on <a href="https://www.linkedin.com/in/srijachava/">LinkedIn</a> or reach out at <a href="mailto:srijachowdarychava03@gmail.com">srijachowdarychava03@gmail.com</a>.</sub>
 </p>
