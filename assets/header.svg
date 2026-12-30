@@ -1,0 +1,27 @@
+<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Srija Chowdary Chava — Software Engineer, AI/ML and Full-Stack">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1712"/>
+      <stop offset="55%" stop-color="#14261d"/>
+      <stop offset="100%" stop-color="#0e1b15"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="400" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6fa882"/>
+      <stop offset="100%" stop-color="#b4d5bf"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#87a992" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="240" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="240" rx="18" fill="url(#grid)"/>
+  <circle cx="1050" cy="40" r="180" fill="#2b5f45" fill-opacity="0.22"/>
+  <circle cx="1120" cy="210" r="120" fill="#4f8f69" fill-opacity="0.14"/>
+  <rect x="64" y="54" width="6" height="132" rx="3" fill="url(#accent)"/>
+  <text x="92" y="76" fill="#9bc2a6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" letter-spacing="2.6">SOFTWARE ENGINEER · AI/ML &amp; FULL-STACK</text>
+  <text x="92" y="132" fill="#f3f8f4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1">Srija Chowdary Chava</text>
+  <text x="92" y="172" fill="#b7cbbd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">M.S. Computer Science @ University of Florida  ·  RAG Systems · Streaming ML · REST APIs</text>
+  <rect x="932" y="102" width="198" height="42" rx="21" fill="#1b3527" stroke="#4f7c60" stroke-width="1"/>
+  <circle cx="958" cy="123" r="5" fill="#7bd397"/>
+  <text x="974" y="128" fill="#d8ece0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">GPA 3.9 / 4.0 · UF</text>
+</svg>
